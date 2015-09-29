@@ -3,6 +3,9 @@ For now, it only works with the new BCN3D Sigma, but we're working on supporting
 
 The process is very simple. Our custom [Cura](https://github.com/BCN3D/BCN3D-Cura-Windows) gets the latest version of the firmware from our Github repository and updates the electronics. You only need to connect the printer to the **PC** with the supplied **USB cable**.
 
+>**We've detected that the printer only connects Desktop Computers, not laptops. It seems a hardware issue.
+>We 're working on solving that as soon as possible.**
+
 As always, if you have any problem or suggestion, post an issue or contact us as usual.
 
 ---
