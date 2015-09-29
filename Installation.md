@@ -1,0 +1,9 @@
+This page will guide you install the software in your computer. It is a normal installation but we want to make a small tutorial just in case.
+
+![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Setup_end.png)
+![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Setup_folder.png)
+![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Setup_machine.png)
+![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Setup_sigma.png)
+![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Setup_wizard.png)
+![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Setup_folder.png)
+![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Cura%20Snapshot.PNG)
