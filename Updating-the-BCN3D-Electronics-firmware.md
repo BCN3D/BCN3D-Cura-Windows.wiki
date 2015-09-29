@@ -8,13 +8,41 @@ As always, if you have any problem or suggestion, post an issue or contact us as
 ---
 ###Let's get started
 
+First of all, you will need at least Cura BCN3D 0.0.9 to update automatically the firmware. Be sure to get it on our repository before doing anything. If you have a newer version, you are set to go.
+
+>Go to Machine -> Check for firmware updates...
+
 ![Check for firmware updates](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/1.png)
+
+A window will appear letting you select your 3D printer model
+
+>Select BCN3D Sigma and click Next. *For now it's the only one working.*
+
+>Click on "Upgrade Firmware".
+
 ![Automatic Firmware updater](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/2.PNG)
+
+Now you should see the Printer connection window.
+
+>Connect your printer with the supplied USB cable and press "Connect Printer".
+
 ![Upgrade BCN3D Sigma Firm](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/3.PNG)
 ![Printer connection](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/4.PNG)
+
+The software now is going to connect to the Board. If everything went ok you should see **Connected** on the status as shown on the snapshot.
+
 ![Connecting to machine](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/5.PNG)
 ![Succesfully connected](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/6.PNG)
+
+>Now you can press "Get firmware version". The software will get your current version and check online if there is 
+>a newer version.
+
 ![Firmware version print](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/7.PNG)
+
+If you've said yes to download the new version, a window will pop up in a few seconds letting you choose the firmware. Cura creates a folder called BCN3DSigma on your Documents folder in order to store the Firmware versions. You can delete it or keep it, you choose!
+
+> Select BCN3DSigma-Firmware-XX-X.X.X folder. The latest firmware!
+
 ![File Selection](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/8.PNG)
 ![Compiled Firmware](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/9.PNG)
 ![Marlin.hex](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/10.PNG)
