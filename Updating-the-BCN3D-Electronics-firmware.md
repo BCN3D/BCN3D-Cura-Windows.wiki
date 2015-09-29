@@ -41,10 +41,21 @@ The software now is going to connect to the Board. If everything went ok you sho
 
 If you've said yes to download the new version, a window will pop up in a few seconds letting you choose the firmware. Cura creates a folder called BCN3DSigma on your Documents folder in order to store the Firmware versions. You can delete it or keep it, you choose!
 
-> Select BCN3DSigma-Firmware-XX-X.X.X folder. The latest firmware!
+> Select "BCN3DSigma-Firmware-XX-X.X.X" folder. The latest firmware!
 
 ![File Selection](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/8.PNG)
+
+>Select "Compiled Firmware" Folder
+
 ![Compiled Firmware](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/9.PNG)
+
+>Select "Marlin.hex" and click open. This is the hexadecimal file Cura will upload to the Printer.
+
 ![Marlin.hex](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/10.PNG)
+
+Then, Cura will start uploading the firmware. You can check the progress with the progress bar. Wait until it's done.
+
+####Caution! During this process don't disconnect the printer!
+
 ![Uploading firmware](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/11.PNG)
 ![Done!](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/12.PNG)
