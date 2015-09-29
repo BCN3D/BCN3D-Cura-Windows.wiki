@@ -1,14 +1,14 @@
 In this page you will find all the steps in order to **update the firmware version** of your BCN3D 3D Printer.
 For now, it only works with the new BCN3D Sigma, but we're working on supporting earlier machines like the BCN3D+ and the BCN3DR.
 
-The process is very simple. Our custom Cura gets the latest version of the firmware from our Github repository and updates the electronics. You only need to connect the printer to the **PC** with the supplied **USB cable**.
+The process is very simple. Our custom [Cura](https://github.com/BCN3D/BCN3D-Cura-Windows) gets the latest version of the firmware from our Github repository and updates the electronics. You only need to connect the printer to the **PC** with the supplied **USB cable**.
 
 As always, if you have any problem or suggestion, post an issue or contact us as usual.
 
 ---
 ###Let's get started
 
-First of all, you will need at least Cura BCN3D 0.0.9 to update automatically the firmware. Be sure to get it on our repository before doing anything. If you have a newer version, you are set to go.
+First of all, you will need at least [Cura BCN3D 0.0.9](https://github.com/BCN3D/BCN3D-Cura-Windows/releases) to update automatically the firmware. Be sure to get it on our repository before doing anything. If you have a newer version, you are set to go.
 
 >Go to Machine -> Check for firmware updates...
 
