@@ -1,4 +1,4 @@
-This page will guide you install the software in your computer. It is a normal installation but we wanted to make a small tutorial just in case.
+This page will guide you through the installation of the software in your computer. It is a normal installation but we wanted to make a small tutorial just in case.
 
 Just follow the steps.
 
