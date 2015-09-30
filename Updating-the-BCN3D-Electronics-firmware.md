@@ -3,7 +3,7 @@ For now, it only works with the new BCN3D Sigma, but we're working on supporting
 
 The process is very simple. Our custom [Cura](https://github.com/BCN3D/BCN3D-Cura-Windows) gets the latest version of the firmware from our Github repository and updates the electronics. You only need to connect the printer to the **PC** with the supplied **USB cable**.
 
->**We've detected that the printer only connects Desktop Computers, not laptops. It seems a hardware issue.
+>**We've detected that the printer only connects to Desktop Computers, not laptops. It seems to be a hardware issue.
 >We 're working on solving that as soon as possible.**
 
 As always, if you have any problem or suggestion, post an issue or contact us as usual.
@@ -42,7 +42,7 @@ The software now is going to connect to the Board. If everything went ok you sho
 
 ![Firmware version print](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/7.PNG)
 
-If you've said yes to download the new version, a window will pop up in a few seconds letting you choose the firmware. Cura creates a folder called BCN3DSigma on your Documents folder in order to store the Firmware versions. You can delete it or keep it, you choose!
+If you've said yes to download the new version, a window will pop up in a few seconds letting you choose the firmware. Cura creates a folder called BCN3DSigma in your Documents folder in order to store the Firmware versions. You can delete it or keep it, you choose!
 
 > Select "BCN3DSigma-Firmware-XX-X.X.X" folder. The latest firmware!
 
