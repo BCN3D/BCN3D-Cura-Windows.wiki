@@ -7,4 +7,4 @@ Here you can find how to download the latest version of the **Cura software** *t
 
 By default, the latest release will appear first and the older versions down below. That way you can easily keep track of the changes we're doing.
 
-Please, if you have any comment or suggestion, don't forget to contact us through the [issues](https://github.com/BCN3D/BCN3D-Cura-Mac/issues) page!
+Please, if you have any comments or suggestions, don't forget to contact us through the [issues](https://github.com/BCN3D/BCN3D-Cura-Mac/issues) page!
