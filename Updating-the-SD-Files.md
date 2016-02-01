@@ -2,12 +2,36 @@ Sometimes when releasing new firmware updates, it's necessary to update the file
 
 Doing this update it's quite simple. Here you can find the steps to doing so:
 
-   1 Undo the screw holding the LCD Cover and take off the micro SD card. You just need to push in and the sd card will come off. Be careful not to lose the card inside the printer. 
+***
 
-   2 Download the SD files from the releases page and unzip them. 
+   **1)** Undo the screw holding the LCD Cover and take off the micro SD card. You just need to push in and the sd card will come off. Be careful not to lose the card inside the printer. 
 
-   3 Connect the SD card to your computer and substitute the old files for the new ones. Just overwrite. 
+<div style="text-align:center">
+<img src="https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/cover_undo.JPG" width="500">
+<img src="https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/lcd_printer.JPG" width="500">
+</div>
 
-   4 DONE! Insert the SD card back on the LCD Display and close the LCD Cover. 
+
+***
+
+   **2)** Download the SD files from the releases page and unzip them. 
+
+![Get the latest SD Files](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/SD_files.PNG)
+
+
+***
+
+
+   **3)** Connect the SD card to your computer and substitute the old files for the new ones. Just overwrite. 
+
+
+***
+
+
+   **4)** DONE! Insert the SD card back on the LCD Display and close the LCD Cover. 
+
+
+***
+
 
 Now your LCD should be updated with new features. 
