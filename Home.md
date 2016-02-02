@@ -20,4 +20,5 @@ To provide a better printing experience, our version incorporates some changes i
 + [Installation](https://github.com/BCN3D/BCN3D-Cura-Windows/wiki/Installation)
 + Using Cura for the first time
 + [Updating the BCN3D Electronics firmware](https://github.com/BCN3D/BCN3D-Cura-Windows/wiki/Updating-the-BCN3D-Electronics-firmware)
++ [Manually changing the firmware in Cura](https://github.com/BCN3D/BCN3D-Cura-Windows/wiki/Manually-changing-the-firmware-in-Cura)
 + [Updating LCD SD Files](https://github.com/BCN3D/BCN3D-Cura-Windows/wiki/Updating-the-SD-Files)
