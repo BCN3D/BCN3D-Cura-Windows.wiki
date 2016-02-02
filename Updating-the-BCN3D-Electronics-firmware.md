@@ -62,3 +62,5 @@ Then, Cura will start uploading the firmware. You can check the progress with th
 
 ![Uploading firmware](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/11.PNG)
 ![Done!](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/12.PNG)
+
+Now you can disconnect the USB cable from the printer and reboot it. You should see the new version in the bottom right corner.
