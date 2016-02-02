@@ -8,7 +8,7 @@ The process is very simple. Our custom [Cura](https://github.com/BCN3D/BCN3D-Cur
 
 As always, if you have any problem or suggestion, post an [issue](https://github.com/BCN3D/BCN3D-Cura-Windows/issues) or contact us as usual.
 
-This wiki-page explains how to update the firmware _**"automagically"**_ but if you are looking for a way of uploading a diferent firmware manually, without arduino and compiling, better check this page.
+This wiki-page explains how to update the firmware _**"automagically"**_ but if you are looking for a way of uploading a diferent firmware manually, without arduino and compiling, better [check this page](https://github.com/BCN3D/BCN3D-Cura-Windows/wiki/Manually-changing-the-firmware-in-Cura).
 
 ---
 ##Let's get started
