@@ -3,13 +3,15 @@ For now, it only works with the new BCN3D Sigma, but we're working on supporting
 
 The process is very simple. Our custom [Cura](https://github.com/BCN3D/BCN3D-Cura-Windows) gets the latest version of the firmware from our Github repository and updates the electronics. You only need to connect the printer to the **PC** with the supplied **USB cable**.
 
->**We've detected that the printer only connects to Desktop Computers, not laptops. It seems to be a hardware issue.
->We 're working on solving that as soon as possible.**
+>**We've detected that some printers only connect to Desktop Computers, not laptops. It seems to be a hardware issue.
+>We 're working on solving that as soon as possible. If you experience this problem, please [contact us](sat@bcn3dtechnologies.com) with subject "Laptop not connecting" as soon as posible to solve the issue.**
 
-As always, if you have any problem or suggestion, post an issue or contact us as usual.
+As always, if you have any problem or suggestion, post an [issue](https://github.com/BCN3D/BCN3D-Cura-Windows/issues) or contact us as usual.
+
+This wiki-page explains how to update the firmware _**"automagically"**_ but if you are looking for a way of uploading a diferent firmware manually, without arduino and compiling, better check this page.
 
 ---
-###Let's get started
+##Let's get started
 
 First of all, you will need at least [Cura BCN3D 0.0.9](https://github.com/BCN3D/BCN3D-Cura-Windows/releases) to update automatically the firmware. Be sure to get it on our repository before doing anything. If you have a newer version, you are set to go.
 
@@ -67,7 +69,7 @@ If you've said yes to download the new version, a window will pop up in a few se
 ---
 Then, Cura will start uploading the firmware. You can check the progress with the progress bar. Wait until it's done.
 
-####Caution! During this process don't disconnect the printer!
+###Caution! During this process don't disconnect the printer!
 
 ![Uploading firmware](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/11.PNG)
 ![Done!](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/12.PNG)
