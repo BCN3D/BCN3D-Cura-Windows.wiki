@@ -17,6 +17,7 @@ First of all, you will need at least [Cura BCN3D 0.0.9](https://github.com/BCN3D
 
 ![Check for firmware updates](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/1.png)
 
+---
 A window will appear letting you select your 3D printer model
 
 >Select BCN3D Sigma and click Next. *For now it's the only one working.*
@@ -25,6 +26,7 @@ A window will appear letting you select your 3D printer model
 
 ![Automatic Firmware updater](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/2.PNG)
 
+---
 Now you should see the Printer connection window.
 
 >Connect your printer with the supplied USB cable and press "Connect Printer".
@@ -32,30 +34,37 @@ Now you should see the Printer connection window.
 ![Upgrade BCN3D Sigma Firm](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/3.PNG)
 ![Printer connection](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/4.PNG)
 
+---
 The software now is going to connect to the Board. If everything went ok you should see **Connected** on the status as shown on the snapshot.
 
 ![Connecting to machine](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/5.PNG)
 ![Succesfully connected](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/6.PNG)
 
+---
 >Now you can press "Get firmware version". The software will get your current version and check online if there is 
 >a newer version.
 
 ![Firmware version print](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/7.PNG)
 
+---
 If you've said yes to download the new version, a window will pop up in a few seconds letting you choose the firmware. Cura creates a folder called BCN3DSigma in your Documents folder in order to store the Firmware versions. You can delete it or keep it, you choose!
 
 > Select "BCN3DSigma-Firmware-XX-X.X.X" folder. The latest firmware!
 
 ![File Selection](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/8.PNG)
 
+---
 >Select "Compiled Firmware" Folder
 
 ![Compiled Firmware](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/9.PNG)
+
+---
 
 >Select "Marlin.hex" and click open. This is the hexadecimal file Cura will upload to the Printer.
 
 ![Marlin.hex](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Firmware%20updates/10.PNG)
 
+---
 Then, Cura will start uploading the firmware. You can check the progress with the progress bar. Wait until it's done.
 
 ####Caution! During this process don't disconnect the printer!
