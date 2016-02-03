@@ -33,7 +33,4 @@ Doing this update it's quite simple. Here you can find the steps to doing so:
 
 ***
 
-You can see the process of updating the Firmware automatically in Cura and updating the SD files in the next video:
-
-
 Now your LCD should be updated with new features. 
