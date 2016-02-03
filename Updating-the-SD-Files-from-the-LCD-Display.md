@@ -20,7 +20,7 @@ Doing this update it's quite simple. Here you can find the steps to doing so:
 
 ***
 
-   **2)** Download the SD files from the releases page and unzip them. 
+   **2)** Download the SD files from the [releases](https://github.com/BCN3D/BCN3DSigma-Firmware/releases) page and unzip them. 
 
 ![Get the latest SD Files](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/SD_files.PNG)
 
