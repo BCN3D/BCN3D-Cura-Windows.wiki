@@ -1,6 +1,8 @@
 Cura is very very versatile, it lets you upload a custom firmware to your printer without the need of an IDE (like Arduino) and no compiling at all. The only thing you need is the `.hex` file of the firmware version you want to upload. 
 
-You can get the diferent versions of the firmware in the [releases page](https://github.com/BCN3D/BCN3DSigma-Firmware/releases).
+You can get the diferent versions of the firmware in the [releases page](https://github.com/BCN3D/BCN3DSigma-Firmware/releases). Under the release notes you will find the `.zip` files for the Firmware itself **(Source Code.zip)**. and the `.zip` file for the LCD Display **(SD.files.vXXX.zip)**. 
+
+![SD files in zip folder](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/SD_files.PNG)
 
 Just download the `.zip` file and unzip ip. Under the `Compiled Firmware` folder you'll find the `.hex` file we're loking for.
 
@@ -22,5 +24,3 @@ The Software will start uploading the firmware and a progress bar should appear.
 How to change LCD SD files: [click here](https://github.com/BCN3D/BCN3D-Cura-Windows/wiki/Updating-the-SD-Files)
 
 Not changing the LCD Display may lead to errors and malfunctions.
-
-![SD files in zip folder](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/SD_files.PNG)
