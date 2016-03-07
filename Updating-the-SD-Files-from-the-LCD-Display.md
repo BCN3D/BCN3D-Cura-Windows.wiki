@@ -10,7 +10,7 @@ Doing this update it's quite simple. Here you can find the steps to doing so:
 
 ***
 
-   **1)** Undo the screw holding the LCD Cover and take off the micro SD card. You just need to push in and the sd card will come off. Be careful not to lose the card inside the printer. 
+   **1)** Undo the screw holding the LCD Cover and take off the micro SD card. You just need to push in and the sd card will come off. Be careful not to lose the card inside the printer. Be aware of the orientation of the SD card as well. The letter must face towards the printer. The SD card will be correctly mounted when you hear the click of the spring. 
 
 <div style="text-align:center">
 <img src="https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/cover_undo.JPG" width="500">
@@ -20,7 +20,9 @@ Doing this update it's quite simple. Here you can find the steps to doing so:
 
 ***
 
-   **2)** Download the SD files from the releases ([click here!](https://github.com/BCN3D/BCN3DSigma-Firmware/releases)) page and unzip them. 
+   **2)** Download the SD files from the releases page ([click here!](https://github.com/BCN3D/BCN3DSigma-Firmware/releases)). The file is the one under the **"Downloads"** section with the name *SD.files.vXXX.zip*. 
+
+unzip it. 
 
 ![Get the latest SD Files](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/SD_files.PNG)
 
@@ -28,7 +30,7 @@ Doing this update it's quite simple. Here you can find the steps to doing so:
 ***
 
 
-   **3)** Connect the SD card to your computer and substitute the old files for the new ones. Just overwrite. 
+   **3)** Connect the SD card to your computer and substitute the old files for the new ones. It's better if you delete all the old files and copy the new ones.
 
 
 ***
@@ -39,4 +41,4 @@ Doing this update it's quite simple. Here you can find the steps to doing so:
 
 ***
 
-Now your LCD should be updated with new features. 
+Now your LCD should be updated with new features. Bear in mind that you can always check the version installed during the splash screen at the bottom right corner. 
