@@ -1,8 +1,9 @@
 Sometimes when releasing new firmware updates, it's necessary to update the files of the LCD Display in order to get new functionalities and menus. 
 
 > ### Format the micro SD Card  
-It's not necessary but if you want to format the micro SD card of the LCD Display, you need to do it in **FAT16**.   
-FAT32 will not work!
+It's not always necessary but we recommend you to format the micro SD card of the LCD Display, you need to do it in **FAT16**. In Windows you can use the native format tool or [this official tool](https://www.sdcard.org/downloads/formatter_4/)   
+
+>FAT32 will not work!
 
 >Caution when doing this on a MacOS machine. We recommend doing it like [this](http://www.liquidx.net/blog/2007/05/26/format-partition-as-fat16-on-mac-osx/)
 
