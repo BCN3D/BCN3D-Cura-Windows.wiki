@@ -22,4 +22,4 @@ To provide a better printing experience, our version incorporates some changes i
 + [Updating the BCN3D Electronics firmware](https://github.com/BCN3D/BCN3D-Cura-Windows/wiki/Updating-the-BCN3D-Electronics-firmware)
 + [Manually changing the firmware in Cura](https://github.com/BCN3D/BCN3D-Cura-Windows/wiki/Manually-changing-the-firmware-in-Cura)
 + [Updating LCD SD Files](https://github.com/BCN3D/BCN3D-Cura-Windows/wiki/Updating-the-SD-Files-from-the-LCD-Display)
-+ [Installing Virtual COM Port drivers in Windows]()
++ [Installing Virtual COM Port drivers in Windows](https://github.com/BCN3D/BCN3D-Cura-Windows/wiki/Installing-Virtual-COM-Ports-in-Windows)
