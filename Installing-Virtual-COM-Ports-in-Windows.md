@@ -10,4 +10,6 @@ When you plug in a new device on your PC, Windows (7 minimum) should recognize i
 
 * Now, the printer should be visible under _Ports (COM & LPT)_ in windows [device manager](http://windows.microsoft.com/es-es/windows/open-device-manager#1TC=windows-7).
 
+![device manager](http://www.usconverters.com/images/device-manager.jpg)
+
 If you have any problems, please refer to the [official documentation from FTDI](http://www.ftdichip.com/Support/Documents/InstallGuides.htm). There you will find all the guides and troubleshoothing needed. Here's an [example of the guide](http://www.ftdichip.com/Support/Documents/AppNotes/AN_119_FTDI_Drivers_Installation_Guide_for_Windows7.pdf) for windows 7.
