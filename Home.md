@@ -1,8 +1,8 @@
-###Welcome to the BCN3D Cura for Windows Wiki!
+###Welcome to the BCN3D Wiki!
 
-Here you can find all the technical information about the downloads, installation and updates of the **BCN3D Cura** for *Windows*.
+Here you can find all the technical information about downloading, installing and updating **BCN3D Cura** for *Windows*. Also we've written a few pages with tips & tricks to take full advantage of your BCN3D Sigma 3D Printer. In the section below you'll find a table of contents with all the topics explained. 
 
-If you find there's any information missing, please let us know through the [issues](https://github.com/BCN3D/BCN3D-Cura-Windows/issues) section. 
+If you find there's any information missing or want to suggest something, please let us know via the usual communications channels.
 
 ###Some notes about Cura
 
