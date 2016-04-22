@@ -1,4 +1,4 @@
-In this guide, you can find how to install the latest version of the **Pronterface software** and how to configure it for working with the **BCN3D Sigma**.
+In this guide, you will find all the steps needed to install the latest version of **Pronterface software** and how to configure it to make it work with the **BCN3D Sigma**.
 
 1. Go to [Pronterface official page](http://www.pronterface.com/) and click on the **Download** section.
 
@@ -10,7 +10,7 @@ In this guide, you can find how to install the latest version of the **Pronterfa
     ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Pronterface/download_apartat.png)
 
 
-3. Now you have to select the correct ZIP depending of your OS. In **green** is marked the download file for **MacOS** and in **red** is marked the download file for **Windows**.
+3. Now you have to select the correct ZIP depending on your OS. In **green** is marked the download file for **MacOS** and in **red** is marked the download file for **Windows**.
 
     ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Pronterface/download_final.png)
 
@@ -23,7 +23,7 @@ In this guide, you can find how to install the latest version of the **Pronterfa
     ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Pronterface/Executable.png)
 
 
-6. Now we need to change the information of our printer in the settings tab. Go to **Settings** -> **Options**.
+6. Now you need to change the information of our printer in the settings tab. Go to **Settings** -> **Options**.
 
     ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Pronterface/options_selection.png)
 
@@ -33,14 +33,16 @@ In this guide, you can find how to install the latest version of the **Pronterfa
     ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Pronterface/config.png)
 
 
-8. Try to start the communication with the printer. Firstly you have to set the correct serial port pressing the **Port** button. *NOTE: If the printer it's properly connected, it will reset when button is pressed.*
+8. Try to start the communication with the printer. Firstly you have to set the correct serial port pressing the **Port** button. 
 
     ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Pronterface/port_set.png)
 
 
-9. Now press the **Connect** button. The program will try to connect to the printer. *NOTE: If the printer it's properly connected, it will reset when button is pressed.*
+9. Now press the **Connect** button. The program will try to connect to the printer. 
 
-    ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Pronterface/connect.png)
+> *NOTE: If the printer it's properly connected, it will reset when button is pressed.*
+
+![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Pronterface/connect.png)
 
 
 10. If this message appears on the command prompt, the printer it's properly connected.
@@ -48,20 +50,21 @@ In this guide, you can find how to install the latest version of the **Pronterfa
     ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Pronterface/conection_ok.png)
 
 
-**Congratulations!** Now you are ready for use Pronterface with your BCN3D Sigma. If you want to use with any other printer from BCN3D Technologies, you only have to change the settings of the printer and it will properly work.
+**Congratulations!** Now you are ready to use Pronterface with your BCN3D Sigma. If you want to use it with any other printer from BCN3D Technologies, you only have to change the settings of the printer and it will work flawlessly.
 
 Here it's an overview of the main interface:
 
 ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Pronterface/overview.png)
 
-* In **red** is marked the printer connection section. Here you can set the connection port and baud rate. You can also disconnect the printer and reset the connection.
+* In **red** is marked the printer connection section. Here you can set the connection port and baudrate. You can also disconnect the printer and reset the connection.
 
-* In **green** is marked the printer control section. Here you can adjust temperatures, do manual autohome, set extruder temperatures, move the axis, and many more.
+> Remember that the Baudrate will be 250000 for the **BCN3D Sigma**
 
-* In **blue** is marked the file section. Here you can load a file from the computer and print it.
+* In **green** is marked the printer control section. Here you can adjust temperatures, do manual autohoming, set extruder temperatures, move the axis, and many more.
 
-* In **orange** is marked the print simulation. Here you can se how the design will be printed and where in the build platform.
+* In **blue** is marked the file section. Here you can load a file from the computer and print via the USB cable. If you disconnect the printer the print will stop.
 
-* In **purple** is marked the command prompt. Here you can see what you are sending to the printer and what it returns to you.
+* In **orange** is marked the print simulation area. Here you can see how the design will be printed and where in the build platform.
 
-* In **yellow** is marked the Gcode injector. Here you can directly send a Gcode to the printer like M303 for auto PID tune. 
+* In **purple** is marked the command prompt. Here you can see what you are sending to the printer and what it returns to you. 
+* In **yellow** is marked the Gcode sender. Here you can directly send a Gcode to the printer like M303 for auto PID tune. We'll use this area to send g-codes manually.
