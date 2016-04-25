@@ -40,9 +40,9 @@ In this guide, you will find all the steps needed to install the latest version 
 
 9. Now press the **Connect** button. The program will try to connect to the printer. 
 
-> *NOTE: If the printer it's properly connected, it will reset when button is pressed.*
+    > *NOTE: If the printer it's properly connected, it will reset when button is pressed.*
 
-![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Pronterface/connect.png)
+    ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/Pronterface/connect.png)
 
 
 10. If this message appears on the command prompt, the printer it's properly connected.
@@ -58,7 +58,7 @@ Here it's an overview of the main interface:
 
 * In **red** is marked the printer connection section. Here you can set the connection port and baudrate. You can also disconnect the printer and reset the connection.
 
-> Remember that the Baudrate will be 250000 for the **BCN3D Sigma**
+    > Remember that the Baudrate will be 250000 for the **BCN3D Sigma**
 
 * In **green** is marked the printer control section. Here you can adjust temperatures, do manual autohoming, set extruder temperatures, move the axis, and many more.
 
