@@ -31,6 +31,6 @@ We've found that you need to configure the menu under `tools > Firmware Configur
 ![Simplify's config menu](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/simplify%20options.jpg)
 
 
-Then you can connect to the printer normally. 
+Be aware of disabling "allow command buffering". Then you can connect to the printer normally. 
 
 >Remember to set the **Baudrate** to 250000!
