@@ -26,7 +26,9 @@ RECEIVED: ok T:17.7 /0.0 B:18.6 /0.0 T0:17.7 /0.0 T1:19.0 /0.0 @:0 B@:0
   Connection failed.
 ```
 
-We've found that you need to configure the menu under `tools > Firmware Configuration > Communication` and set the options like in the following screen capture. 
+We've found that you need to configure the menu under `tools > Firmware Configuration > Communication` and set the options like in the following screen capture:
+
+![Simplify's config menu](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/simplify%20options.jpg)
 
 
 Then you can connect to the printer normally. 
