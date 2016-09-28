@@ -10,6 +10,8 @@ As always, if you have any problem or suggestion, post an [issue](https://github
 
 This wiki-page explains how to update the firmware _**"automagically"**_ but if you are looking for a way of uploading a diferent firmware manually, without arduino and compiling, better [check this page](https://github.com/BCN3D/BCN3D-Cura-Windows/wiki/Manually-changing-the-firmware-in-Cura).
 
+> :point_up: **We've made a video showing all the process to update the firmware and the display SD files. You can view it  on [youtube](https://www.youtube.com/watch?v=Api79e6lD4U).**
+
 ---
 ##Let's get started
 
