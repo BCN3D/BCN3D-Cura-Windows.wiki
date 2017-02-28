@@ -6,17 +6,40 @@ It's not always necessary but we recommend you to format the micro SD card of th
 >FAT32 will not work!
 
 
->As it's a defective SD we will send you a new 8GB SD Card (class 10) for gcode storage.
- format the Storage SD (8GB) to be used as LCD SD.
-Go to windows logo, type cmd and open a command prompt.
-from there type DISKPART and press intro. It will open the diskpart app in the terminal.Imágenes integradas 1
-type list diskImágenes integradas 2
-type select disk 2 (for me the SD was disk 2, select the one which has the same size as the Storage SD: around 7500MB)Imágenes integradas 3
-type list partImágenes integradas 4
-type cleanImágenes integradas 5
-type create part primary size=500Imágenes integradas 6
-type activeImágenes integradas 7
-type format fs=fat quickImágenes integradas 8
+>
+1. Go to windows logo, type cmd and open a command prompt.
+2. From there type DISKPART and press intro. It will open the diskpart app in the terminal.
+
+![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/1.png)
+
+3. Type list diskImágenes
+
+![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/2.png)
+
+4. Type select disk 2 (for me the SD was disk 2, select the one which has the same size as the Storage SD: around 7500MB)
+
+![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/3.png)
+
+5. Type list part 
+
+![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/4.png)
+
+6. Type clean
+
+![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/5.png)
+
+7. Type create part primary size=500
+
+![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/6.png)
+
+8. Type active
+
+![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/7.png)
+
+9. Type format fs=fat quick
+
+![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/8.png)
+
 Now you can close the command prompt
 Physically eject the sd and insert back in. Copy the SD files for the LCD
 
