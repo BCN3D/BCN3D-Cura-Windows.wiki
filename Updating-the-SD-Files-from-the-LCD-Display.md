@@ -6,35 +6,35 @@ It's not always necessary but we recommend you to format the micro SD card of th
 >FAT32 will not work!
 
 1. Go to Windows logo, type `cmd` and open a command prompt.
-2. From there type DISKPART and press intro. It will open the diskpart app in the terminal.
+2. From there type `DISKPART` and press intro. It will open the diskpart app in the terminal.
 
 ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/1.png)
 
-3. Type list disk
+3. Type `list disk`
 
 ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/2.png)
 
-4. Type select disk 2 (for me the SD was disk 2, select the one which has the same size as the Storage SD: around 7500MB)
+4. Type `select disk 2` (for me the SD was disk 2, select the one which has the same size as the Storage SD: around 7500MB)
 
 ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/3.png)
 
-5. Type list part 
+5. Type `list part` 
 
 ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/4.png)
 
-6. Type clean
+6. Type `clean`
 
 ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/5.png)
 
-7. Type create part primary size=500
+7. Type `create part primary size=500`
 
 ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/6.png)
 
-8. Type active
+8. Type `active`
 
 ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/7.png)
 
-9. Type format fs=fat quick
+9. Type `format fs=fat quick`
 
 ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/8.png)
 
