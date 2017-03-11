@@ -5,7 +5,7 @@ It's not always necessary but we recommend you to format the micro SD card of th
 
 >FAT32 will not work!
 
-1. Go to windows logo, type cmd and open a command prompt.
+1. Go to Windows logo, type `cmd` and open a command prompt.
 2. From there type DISKPART and press intro. It will open the diskpart app in the terminal.
 
 ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/1.png)
