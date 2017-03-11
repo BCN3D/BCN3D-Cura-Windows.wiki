@@ -12,7 +12,7 @@ It's not always necessary but we recommend you to format the micro SD card of th
 
 ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/1.png)
 
-3. Type list diskImágenes
+3. Type list disk
 
 ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/2.png)
 
