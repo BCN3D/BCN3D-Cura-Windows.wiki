@@ -38,8 +38,9 @@ It's not always necessary but we recommend you to format the micro SD card of th
 
 ![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/formatSD/8.png)
 
-Now you can close the command prompt
-Physically eject the sd and insert back in. Copy the SD files for the LCD
+Now you can close the command prompt.
+
+Physically eject the sd and insert back in. Copy the SD files for the LCD.
 
 >Caution when doing this on a MacOS machine. We recommend doing it like [this](http://www.liquidx.net/blog/2007/05/26/format-partition-as-fat16-on-mac-osx/)
 
