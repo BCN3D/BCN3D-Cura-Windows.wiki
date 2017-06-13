@@ -5,18 +5,27 @@ It's not always necessary but we recommend you to format the micro SD card of th
 
 * RMPET. Oficial tool from 4D Systems. Only for Windows. Download [here](https://drive.google.com/drive/folders/0B_mZMNL93fTtaVhPN0dpRUdSUHM?usp=sharing).
 * Windows native tools via command line. 
+***
 
-#### RMPET. 4D Systems native Tool
+
+
+
+### RMPET. 4D Systems native Tool
 
 Once you've downloaded the files, unzip them and you'll find an `.exe` and a `.rtf` file.
 Launch the `.exe` file and you'll see the next window.
 
+![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/RMPET/RMPET1.PNG)
+
 Insert the SD card and select it on the Drive menu. Follow the instructions on the right column.
+
 Press `Delete Partition Table` -> Select `Maximum FAT16 size (4GB)`-> press `Create Partition Table` with 64K of cluster size -> Press `Format`.
 
+![](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/RMPET/RMPET2.PNG)
 
+***
 
-#### Windows native tools via command line
+### Windows native tools via command line
 
 1. Go to Windows logo, type `cmd` and open a command prompt.
 2. From there type `DISKPART` and press intro. It will open the diskpart app in the terminal.
