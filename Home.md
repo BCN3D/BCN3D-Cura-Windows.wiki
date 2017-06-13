@@ -1,10 +1,10 @@
-###Welcome to the BCN3D Wiki!
+### Welcome to the BCN3D Wiki!
 
 Here you can find all the technical information about downloading, installing and updating **BCN3D Cura** for *Windows*. Also we've written a few pages with tips & tricks to take full advantage of your BCN3D Sigma 3D Printer. In the section below you'll find a table of contents with all the topics explained. 
 
 If you find there's any information missing or want to suggest something, please let us know via the usual communications channels.
 
-###Some notes about Cura
+### Some notes about Cura
 
 Although *BCN3D Technologies* printers are compatible with many G-Code software generators, we recommend using the Cura version developed by *BCN3D Technologies*.
 
@@ -14,7 +14,7 @@ To provide a better printing experience, our version incorporates some changes i
 
 ---
 
-###Table of contents
+### Table of contents
 
 + [Download the latest Cura version](https://github.com/BCN3D/BCN3D-Cura-Windows/wiki/Download-the-latest-Cura-version)
 + [Installation](https://github.com/BCN3D/BCN3D-Cura-Windows/wiki/Installation)
