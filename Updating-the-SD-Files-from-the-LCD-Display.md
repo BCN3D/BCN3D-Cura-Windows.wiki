@@ -1,3 +1,6 @@
+> ## IMPORTANT
+> This repo contains the firmware and the files for the LCD Touchscreen display (for now). It is only needed to update the LCD files to version v122 if your printer is a R16 and your previous firmware version is v 1.2.1. If you have a greater version you only need to update the firmware.
+
 Sometimes when releasing new firmware updates, it's necessary to update the files of the LCD Display in order to get new functionalities and menus. 
 
 ### Format the micro SD Card  
