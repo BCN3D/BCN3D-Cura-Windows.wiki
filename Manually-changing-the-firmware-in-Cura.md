@@ -21,6 +21,6 @@ The Software will start uploading the firmware and a progress bar should appear.
 ##IMPORTANT! 
 > Be aware if the firmware version you atempt to upload needs new files for the LCD display. Notice if in the releases page there's a **SD.files.vXXX.zip**
 
-How to change LCD SD files: [click here](https://github.com/BCN3D/BCN3D-Cura-Windows/wiki/Updating-the-SD-Files)
+How to change LCD SD files: [click here]( https://www.bcn3dtechnologies.com/wp-content/themes/BCN3D/pdfs/how-to-change-the-micro-sd-card-files-of-the-lcd-screen.pdf)
 
 Not changing the LCD Display may lead to errors and malfunctions.
