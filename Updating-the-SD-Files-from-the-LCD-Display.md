@@ -1,5 +1,5 @@
 > ## IMPORTANT
-> This repo contains the firmware and the files for the LCD Touchscreen display (for now). It is only needed to update the LCD files to version v122 if your printer is a R16 and your previous firmware version is v 1.2.1. If you have a greater version you only need to update the firmware.
+> When a new release is done, normally is needed updating the SD files of the display. That way we can update menus, graphics and functionalities. You can find more information on how to update the [LCD SD files here](https://www.bcn3dtechnologies.com/wp-content/themes/BCN3D/pdfs/how-to-change-the-micro-sd-card-files-of-the-lcd-screen.pdf).
 
 Sometimes when releasing new firmware updates, it's necessary to update the files of the LCD Display in order to get new functionalities and menus. 
 
@@ -73,28 +73,8 @@ Physically eject the sd and insert back in. Copy the SD files for the LCD.
 
 ### Updating the files
 
-Doing this update it's quite simple. Here you can find the steps to doing so:
+You can find more information on how to update the [LCD SD files here](https://www.bcn3dtechnologies.com/wp-content/themes/BCN3D/pdfs/how-to-change-the-micro-sd-card-files-of-the-lcd-screen.pdf). 
 
-   **1)** Undo the screw holding the LCD Cover and take off the micro SD card. You just need to push in and the sd card will come off. Be careful not to lose the card inside the printer. Be aware of the orientation of the SD card as well. The letter must face towards the printer. The SD card will be correctly mounted when you hear the click of the spring. 
-
-<div style="text-align:center">
-<img src="https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/cover_undo.JPG" width="500">
-<img src="https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/lcd_printer.JPG" width="500">
-</div>
-
-
-   **2)** Download the SD files from the releases page ([click here!](https://github.com/BCN3D/BCN3DSigma-Firmware/releases)). The file is the one under the **"Downloads"** section with the name *SD.files.vXXX.zip*. 
-
-unzip it. 
-
-![Get the latest SD Files](https://github.com/BCN3D/BCN3D-Cura-Windows/blob/master/img/SD_files.PNG)
-
-
-
-   **3)** Connect the SD card to your computer and substitute the old files for the new ones. It's better if you delete all the old files and copy the new ones.
-
-
-   **4)** DONE! Insert the SD card back on the LCD Display and close the LCD Cover. 
-
+***
 
 Now your LCD should be updated with new features. Bear in mind that you can always check the version installed during the splash screen at the bottom right corner. 
