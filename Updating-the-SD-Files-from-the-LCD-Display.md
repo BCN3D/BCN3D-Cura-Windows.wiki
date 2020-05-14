@@ -73,7 +73,7 @@ Physically eject the sd and insert back in. Copy the SD files for the LCD.
 
 ### Updating the files
 
-You can find more information on how to update the [LCD SD files here](https://www.bcn3dtechnologies.com/wp-content/themes/BCN3D/pdfs/how-to-change-the-micro-sd-card-files-of-the-lcd-screen.pdf). 
+You can find more information on how to update the [LCD SD files here](https://support.bcn3d.com/knowledge/update-micro-sd-files-lcd-bcn3d-sigma). 
 
 ***
 
